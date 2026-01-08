@@ -1,0 +1,75 @@
+
+/* news.blade.php */
+.news-title {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.news-subtitle {
+    color: #6c757d;
+    font-size: 15px;
+}
+.breaking-box {
+    background: #fff3f3;
+    border-left: 4px solid #dc3545;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 4px;
+}
+
+.breaking-badge {
+    background: #dc3545;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+.section-title {
+    font-weight: 600;
+    border-left: 4px solid #0d6efd;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+.news-card {
+    border: none;
+    transition: 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.news-card h5 {
+    font-size: 18px;
+    font-weight: 600;
+}
+.sidebar-card {
+    border: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    border-radius: 6px;
+}
+
+.sidebar-card .card-header {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+.paper-btn {
+    font-weight: 500;
+    border-radius: 30px;
+}
+.alert-list li {
+    margin-bottom: 6px;
+}
+@media (max-width: 768px) {
+    .news-title {
+        font-size: 24px;
+    }
+
+    .section-title {
+        font-size: 16px;
+    }
+}

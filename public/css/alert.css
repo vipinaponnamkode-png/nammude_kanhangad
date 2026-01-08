@@ -1,0 +1,96 @@
+/* ================================
+   POLICE EMERGENCY ALERTS
+================================ */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.alerts-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #b30000;
+    margin-bottom: 5px;
+}
+
+.alerts-subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Alert Card */
+.alert-card {
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    border-left: 6px solid #999;
+}
+
+.alert-card h4 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Message */
+.alert-card p {
+    margin: 10px 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Date */
+.alert-date {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Severity Colors */
+.alert-low {
+    border-left-color: #2ecc71;
+}
+
+.alert-medium {
+    border-left-color: #3498db;
+}
+
+.alert-high {
+    border-left-color: #f39c12;
+}
+
+.alert-critical {
+    border-left-color: #c0392b;
+}
+
+/* Severity Badge */
+.alert-badge {
+    float: right;
+    padding: 4px 10px;
+    font-size: 12px;
+    color: #fff;
+    border-radius: 3px;
+}
+
+.badge-low { background: #2ecc71; }
+.badge-medium { background: #3498db; }
+.badge-high { background: #f39c12; }
+.badge-critical { background: #c0392b; }
+
+/* Empty State */
+.no-alerts {
+    background: #eef5ff;
+    padding: 15px;
+    border-left: 4px solid #3498db;
+    color: #333;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .alert-card h4 {
+        font-size: 16px;
+    }
+}
