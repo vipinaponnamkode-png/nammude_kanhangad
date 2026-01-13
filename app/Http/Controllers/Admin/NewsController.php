@@ -17,7 +17,7 @@ class NewsController extends Controller
         if (Schema::hasColumn('news', 'category')) {
             $categories = News::query()->distinct()->pluck('category')->filter()->values()->toArray();
         }
-
+       
         if (empty($categories)) {
             $categories = ['General', 'Politics', 'Sports', 'Education'];
         }

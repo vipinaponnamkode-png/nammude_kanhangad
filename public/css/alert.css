@@ -1,18 +1,54 @@
 /* ================================
-   POLICE EMERGENCY ALERTS
+   HERO ALERT SECTION
 ================================ */
+.alert-hero {
+    background: linear-gradient(180deg, #ffffff, #f4f8ff);
+    text-align: center;
+}
 
+/* Hero Title */
+.alert-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #dc3545;
+}
+
+/* Hero Description */
+.alert-description {
+    font-size: 18px;
+    color: #6c757d;
+    max-width: 720px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+}
+
+/* Hero Buttons */
+.alert-hero .btn {
+    border-radius: 50px;
+    padding: 14px 34px;
+    transition: all 0.3s ease;
+}
+
+.alert-hero .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+/* ================================
+   ALERT LIST SECTION
+================================ */
 .container {
     max-width: 900px;
     margin: auto;
     padding: 20px;
 }
 
+/* Section Heading */
 .alerts-title {
     font-size: 26px;
     font-weight: 700;
     color: #b30000;
-    margin-bottom: 5px;
+    margin-bottom: 6px;
 }
 
 .alerts-subtitle {
@@ -23,56 +59,54 @@
 /* Alert Card */
 .alert-card {
     background: #ffffff;
-    border-radius: 6px;
-    padding: 18px;
+    border-radius: 12px;
+    padding: 20px 22px;
     margin-bottom: 18px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
     border-left: 6px solid #999;
+    transition: all 0.3s ease;
 }
 
+.alert-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+}
+
+/* Alert Title */
 .alert-card h4 {
     margin: 0 0 8px;
     font-size: 18px;
-    font-weight: 600;
+    font-weight: 700;
+    color: #222;
 }
 
-/* Message */
+/* Alert Message */
 .alert-card p {
     margin: 10px 0;
     line-height: 1.6;
-    color: #333;
+    color: #444;
 }
 
-/* Date */
+/* Alert Date */
 .alert-date {
     font-size: 13px;
     color: #777;
 }
 
 /* Severity Colors */
-.alert-low {
-    border-left-color: #2ecc71;
-}
-
-.alert-medium {
-    border-left-color: #3498db;
-}
-
-.alert-high {
-    border-left-color: #f39c12;
-}
-
-.alert-critical {
-    border-left-color: #c0392b;
-}
+.alert-low { border-left-color: #2ecc71; }
+.alert-medium { border-left-color: #3498db; }
+.alert-high { border-left-color: #f39c12; }
+.alert-critical { border-left-color: #c0392b; }
 
 /* Severity Badge */
 .alert-badge {
     float: right;
-    padding: 4px 10px;
+    padding: 5px 12px;
     font-size: 12px;
+    font-weight: 600;
     color: #fff;
-    border-radius: 3px;
+    border-radius: 20px;
 }
 
 .badge-low { background: #2ecc71; }
@@ -83,14 +117,102 @@
 /* Empty State */
 .no-alerts {
     background: #eef5ff;
-    padding: 15px;
+    padding: 16px;
     border-left: 4px solid #3498db;
     color: #333;
+    border-radius: 8px;
 }
 
-/* Mobile Responsive */
+/* ================================
+   GLOBAL BUTTON EFFECT
+================================ */
+.btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
 @media (max-width: 600px) {
+    .alert-title {
+        font-size: 30px;
+    }
+
+    .alert-description {
+        font-size: 16px;
+    }
+
     .alert-card h4 {
         font-size: 16px;
+    }
+
+    .alert-hero .btn {
+        width: 100%;
+    }
+}
+/* ================================
+   EMERGENCY HERO SECTION
+================================ */
+.emergency-hero {
+    background: linear-gradient(180deg, #ffffff, #fff1f1);
+    border-bottom: 1px solid #f5c2c7;
+}
+
+/* Badge */
+.emergency-badge {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* Title */
+.emergency-title {
+    font-size: 44px;
+    color: #b30000;
+}
+
+/* Description */
+.emergency-description {
+    font-size: 18px;
+    color: #6c757d;
+    max-width: 720px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* Buttons Wrapper */
+.emergency-actions {
+    margin-top: 20px;
+}
+
+/* Buttons */
+.emergency-btn {
+    border-radius: 50px;
+    padding: 14px 36px;
+    transition: all 0.3s ease;
+}
+
+.emergency-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(179, 0, 0, 0.25);
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+    .emergency-title {
+        font-size: 30px;
+    }
+
+    .emergency-description {
+        font-size: 16px;
+    }
+
+    .emergency-btn {
+        width: 100%;
     }
 }
